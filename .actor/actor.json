@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "sitemap-to-markdown-rag-extractor",
+  "title": "Bulk Website & Docs Sitemap-to-Markdown RAG & AI Agent Extractor",
+  "description": "Convert entire documentation sites, sitemaps, and knowledge bases (100-10,000+ pages) into clean, token-efficient Markdown chunks ready for RAG, Vector DBs (Pinecone, Supabase, Qdrant), CustomGPTs, and MCP AI Agents.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

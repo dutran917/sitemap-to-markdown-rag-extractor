@@ -1,0 +1,37 @@
+{
+  "title": "Bulk Website & Docs Sitemap-to-Markdown RAG Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Website, Docs Root, or Sitemap.xml URLs",
+      "type": "array",
+      "description": "List of root websites, documentation subpaths (e.g. https://docs.example.com), or direct sitemap.xml URLs to convert into clean LLM Markdown.",
+      "editor": "stringList",
+      "prefill": ["https://dutran917.github.io/tools/"]
+    },
+    "maxPages": {
+      "title": "Max Pages to Extract",
+      "type": "integer",
+      "description": "Maximum number of HTML pages to convert into clean RAG-ready Markdown.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "urlPathFilter": {
+      "title": "Optional URL Path Substring Filter",
+      "type": "string",
+      "description": "Only extract pages whose URL contains this substring (e.g. '/docs/' or '/blog/'). Leave empty to include all discovered pages.",
+      "default": ""
+    },
+    "concurrency": {
+      "title": "Parallel Crawl Workers",
+      "type": "integer",
+      "description": "Number of pages fetched and converted to Markdown in parallel.",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 25
+    }
+  },
+  "required": ["startUrls"]
+}

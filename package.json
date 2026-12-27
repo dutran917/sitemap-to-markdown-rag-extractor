@@ -1,0 +1,14 @@
+{
+  "name": "sitemap-to-markdown-rag-extractor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bulk Website & Docs Sitemap-to-Markdown RAG & AI Agent Extractor",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.3.2",
+    "cheerio": "^1.0.0"
+  }
+}

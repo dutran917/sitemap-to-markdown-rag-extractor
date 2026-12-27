@@ -1,0 +1,32 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "documents": {
+      "title": "Extracted Clean Markdown RAG Documents",
+      "transformation": {
+        "fields": [
+          "url",
+          "title",
+          "wordCount",
+          "estimatedTokens",
+          "headingsCount",
+          "codeBlocksCount",
+          "markdown"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "Page URL", "format": "link" },
+          "title": { "label": "Page Title", "format": "text" },
+          "wordCount": { "label": "Words", "format": "number" },
+          "estimatedTokens": { "label": "Est. LLM Tokens", "format": "number" },
+          "headingsCount": { "label": "Headings", "format": "number" },
+          "codeBlocksCount": { "label": "Code Blocks", "format": "number" },
+          "markdown": { "label": "Clean Markdown Content", "format": "text" }
+        }
+      }
+    }
+  }
+}

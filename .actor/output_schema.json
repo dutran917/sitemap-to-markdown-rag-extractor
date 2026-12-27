@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Clean RAG Markdown Pages Dataset",
+  "description": "Token-optimized Markdown documents with titles, headings, estimated token counts, and source URLs ready for Vector DB embedding.",
+  "properties": {
+    "documents": {
+      "type": "string",
+      "title": "Extracted Markdown Documents Table",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=documents"
+    },
+    "results": {
+      "type": "string",
+      "title": "Full RAG Markdown JSON Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
